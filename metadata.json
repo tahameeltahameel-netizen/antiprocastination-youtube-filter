@@ -1,0 +1,6 @@
+{
+  "name": "FOCUSLOCK",
+  "description": "Anti-procrastination YouTube filter for students with grace period, continuous usage monitoring, automatic 5-minute lockout, and distraction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
